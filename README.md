@@ -1,4 +1,4 @@
-# Leaf — Leaf Agent (Leaf AI) CLI & Releases
+# Leaf — CLI & Releases
 
 Official CLI releases and installation guide for **[Leaf Agent](https://leaf.rowan.today)** (**[Leaf AI](https://leaf.rowan.today)**) — run, customize, and share local or cloud AI agents anywhere on the web.
 
